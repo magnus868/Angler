@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "angler"
+version = "1.0.0"
+description = "Sea trout beach-fishing forecast: solunar, pressure, sea temperature, wind and cloud"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["fishing", "sea trout", "solunar", "forecast", "faroe islands"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = []
+
+[project.scripts]
+angler = "angler.cli:main"
+
+[tool.setuptools]
+packages = ["angler"]
